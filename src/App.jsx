@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import RoutePlanner from "./RoutePlanner";
+import RoutePlanner from "./Routeplanner.jsx";
 import AICompanion from "./AICompanion";
 
 import {
